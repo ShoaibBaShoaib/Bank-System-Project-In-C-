@@ -1,0 +1,77 @@
+﻿  Project Bank System.cpp
+D:\MyLibrary\clsString.h(40,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\MyLibrary\clsString.h(45,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\MyLibrary\clsString.h(57,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\MyLibrary\clsString.h(194,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\MyLibrary\clsString.h(325,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\MyLibrary\clsString.h(373,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\MyLibrary\clsDate.h(966,19): warning C4091: 'static ': ignored on left of 'clsDate::stTime' when no variable is declared
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\MyLibrary\clsUtil.h(65,5): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsUser.h(129,12): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'Project%20Bank%20System.cpp')
+      D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsUser.h(23,12):
+      see declaration of 'clsUser::stLoginRegisterRecord'
+  
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsBankClient.h(342,16): warning C4091: 'static ': ignored on left of 'clsBankClient::enSaveResults' when no variable is declared
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsBankClient.h(452,18): warning C4240: nonstandard extension used: access to 'clsBankClient::stTransferLogRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'Project%20Bank%20System.cpp')
+      D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsBankClient.h(176,12):
+      see declaration of 'clsBankClient::stTransferLogRecord'
+  
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsBankClient.h(452,18): warning C4091: 'static ': ignored on left of 'clsBankClient::stTransferLogRecord' when no variable is declared
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsBankClient.h(32,55): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsBankClient.h(425,27): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsBankClient.h(434,31): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsAddClientScreen.h(24,64): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsUpdateClientScreen.h(44,64): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsTotalBalancesScreen.h(56,82): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsTransferScreen.h(39,49): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsTransferScreen.h(44,53): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsCurrency.h(25,106): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsCurrencyUpdateScreen.h(46,21): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsCurrencyCalculatorScreen.h(16,49): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Project%20Bank%20System.cpp')
+  
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsBankClient.h(323,1): warning C4715: 'clsBankClient::Find': not all control paths return a value
+D:\أبوهدهود\AssignmentPro\C11\Project Bank System\clsBankClient.h(382,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+  Project Bank System.vcxproj -> D:\أبوهدهود\AssignmentPro\C11\Project Bank System\x64\Debug\Project Bank System.exe
